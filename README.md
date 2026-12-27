@@ -1,11 +1,13 @@
 # Tropa
 
-VPN-клиент для Windows, Android и телевизоров на Android. Серверов внутри нет: нужна ссылка на подписку или ключ от вашего провайдера VPN.
+VPN-клиент для Windows, Linux, Android и телевизоров на Android. Серверов внутри нет: нужна ссылка на подписку или ключ от вашего провайдера VPN.
 
 ## Скачать
 
 - **Windows 10 и 11 (64-бит):** [Tropa-Windows.zip](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Windows.zip)
 - **Телефоны, планшеты и телевизоры на Android 8 и новее:** [Tropa.apk](https://github.com/lopatation/Tropa/releases/latest/download/Tropa.apk)
+- **Ubuntu 22.04 и новее, Linux Mint и другие на основе Ubuntu:** [Tropa-Ubuntu.deb](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Ubuntu.deb)
+- **CachyOS, Arch Linux и другие на их основе:** [Tropa-Arch.pkg.tar.zst](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Arch.pkg.tar.zst)
 
 Все версии: [Releases](https://github.com/lopatation/Tropa/releases).
 
@@ -29,9 +31,25 @@ VPN-клиент для Windows, Android и телевизоров на Android.
 2. Откройте Tropa: на экране появится QR-код.
 3. В Tropa на телефоне нажмите «⋯» у подписки, выберите «Отправить на телевизор» и наведите камеру на код. Телефон и телевизор должны быть в одной домашней сети.
 
+**Ubuntu и родственные**
+
+Откройте терминал в папке со скачанным файлом и выполните:
+
+```
+sudo apt install ./Tropa-Ubuntu.deb
+```
+
+**CachyOS, Arch и родственные**
+
+```
+sudo pacman -U Tropa-Arch.pkg.tar.zst
+```
+
+После установки Tropa появится в меню приложений. Пароль нужен только при установке: включать VPN и обновлять программу можно без него.
+
 ## Обновить
 
-С версии 0.2.0 приложение само сообщает о новой версии. Нажмите «Настройки» → «Обновить».
+Приложение несколько раз в день проверяет, нет ли новой версии, и само сообщает о ней. Нажмите «Установить». Проверить вручную: «Настройки» → «Проверить обновления».
 
 Перед установкой приложение проверяет цифровую подпись автора, поэтому подменённый файл не поставится.
 
@@ -48,10 +66,10 @@ VPN-клиент для Windows, Android и телевизоров на Android.
 - к адресу вашей подписки и спискам сайтов, которые в ней указаны;
 - к `www.gstatic.com`, чтобы измерить пинг;
 - к `www.cloudflare.com` через VPN, чтобы показать адрес выхода;
-- к GitHub раз в день, чтобы узнать о новой версии.
+- к GitHub каждые 6 часов, чтобы узнать о новой версии.
 
 Статистики и рекламы нет. Настройки и подписки хранятся только на вашем устройстве. На телевизор подписка идёт напрямую с телефона по домашней сети, в зашифрованном виде.
 
 ## Лицензии
 
-VPN работает на ядре [Xray-core](https://github.com/XTLS/Xray-core) (MPL 2.0) с небольшими изменениями. Их текст, `Xray-core-tropa.patch`, и лицензии остальных частей лежат в архиве для Windows, в папке `licenses`.
+VPN работает на ядре [Xray-core](https://github.com/XTLS/Xray-core) (MPL 2.0) с небольшими изменениями. Их текст, `Xray-core-tropa.patch`, и лицензии остальных частей лежат в архиве для Windows, в папке `licenses`, а в Linux в папке `/usr/lib/tropa/licenses`.
