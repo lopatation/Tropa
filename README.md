@@ -4,7 +4,7 @@ VPN-клиент для Windows, Linux, Android и телевизоров на A
 
 ## Скачать
 
-- **Windows 10 и 11 (64-бит):** [Tropa-Windows.zip](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Windows.zip)
+- **Windows 10 и 11 (64-бит):** [Tropa-Setup.exe](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Setup.exe)
 - **Телефоны, планшеты и телевизоры на Android 8 и новее:** [Tropa.apk](https://github.com/lopatation/Tropa/releases/latest/download/Tropa.apk)
 - **Ubuntu 22.04 и новее, Linux Mint и другие на основе Ubuntu:** [Tropa-Ubuntu.deb](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Ubuntu.deb)
 - **CachyOS, Arch Linux и другие на их основе:** [Tropa-Arch.pkg.tar.zst](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Arch.pkg.tar.zst)
@@ -15,10 +15,14 @@ VPN-клиент для Windows, Linux, Android и телевизоров на A
 
 **Windows**
 
-1. Распакуйте архив целиком в обычную папку, например `C:\Tropa`.
-2. Выключите другие VPN.
-3. Запустите `Tropa.exe`. Если Windows покажет синее окно, нажмите «Подробнее», затем «Выполнить в любом случае»: у программы нет платной подписи.
+1. Выключите другие VPN.
+2. Запустите `Tropa-Setup.exe` и разрешите установку. Tropa откроется сама.
+3. Если Windows покажет синее окно, нажмите «Подробнее», затем «Выполнить в любом случае»: у программы нет платной подписи.
 4. Нажмите «+», вставьте ссылку на подписку, выберите сервер и нажмите большую кнопку.
+
+Удалить: «Параметры» → «Приложения» → «Установленные приложения» → Tropa.
+
+Версия без установки: [Tropa-Windows.zip](https://github.com/lopatation/Tropa/releases/latest/download/Tropa-Windows.zip). Распакуйте архив целиком и запустите `Tropa.exe`.
 
 **Android**
 
